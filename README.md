@@ -31,4 +31,4 @@ Saya telah menangani pengembangan berbagai aplikasi web, di antaranya:
 
 ### 📊 GitHub Stats:
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=dimasrizki196&show_icons=true&theme=radical)
